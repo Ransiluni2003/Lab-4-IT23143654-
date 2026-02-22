@@ -1,0 +1,21 @@
+{
+  "name": "lab-4",
+  "version": "1.0.0",
+  "description": "This repository contains Lab 4 coursework.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ransiluni2003/Lab-4-IT23143654-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Ransiluni2003/Lab-4-IT23143654-/issues"
+  },
+  "homepage": "https://github.com/Ransiluni2003/Lab-4-IT23143654-#readme"
+}
