@@ -1,0 +1,2 @@
+This is a sample text file for Node.js file reading demo.
+Welcome to Lab 4!
